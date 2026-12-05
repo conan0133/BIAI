@@ -1,0 +1,27 @@
+# 默认忽略项目根目录下的所有文件
+/*
+
+# 允许上传 Git 配置和数据处理工具包
+!/.gitignore
+!/EEGMI_Dataset/
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略编辑器临时文件
+*.swp
+*.swo
+.vscode/
+
+# 忽略大型脑电数据文件
+*.edf
+epochs*.npz
+
+# 忽略压缩包和日志
+*.zip
+*.tar.gz
+*.log
+
+# 忽略敏感配置
+.env

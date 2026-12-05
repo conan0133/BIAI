@@ -1,0 +1,11 @@
+subject,run,onset,reason
+88,4,,unexpected sampling rate: 128.0
+88,8,,unexpected sampling rate: 128.0
+88,12,,unexpected sampling rate: 128.0
+92,4,,unexpected sampling rate: 128.0
+92,8,,unexpected sampling rate: 128.0
+92,12,,unexpected sampling rate: 128.0
+100,4,,unexpected sampling rate: 128.0
+100,8,,unexpected sampling rate: 128.0
+100,12,,unexpected sampling rate: 128.0
+104,8,102.5,short annotation
